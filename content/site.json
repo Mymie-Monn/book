@@ -13,10 +13,10 @@
   },
   "showreel": {
     "vimeo_url": "",
-    "file": "",
-    "poster": ""
+    "file": "/images/uploads/showreel-web-1080p.mp4",
+    "poster": "/images/uploads/vignette-showreel.png"
   },
-  "audiences": "Startups & SaaS · Agences de communication · Associations",
+  "audiences": "Script  · Story-board · Graphisme · Animation · Montage · Motion · Logiciel & IA  · Team Lead",
   "contact": {
     "title": "Un projet ?",
     "title_accent": "Parlons-en.",
@@ -24,6 +24,6 @@
     "phone": "06 34 57 35 46",
     "malt": "https://www.malt.fr/profile/myriammonneraud1",
     "linkedin": "https://fr.linkedin.com/in/myriammonneraud",
-    "vimeo": "https://vimeo.com/user13097340"
+    "vimeo": ""
   }
 }
