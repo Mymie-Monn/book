@@ -1,0 +1,57 @@
+{
+  "kicker": "Galerie",
+  "title": "Graphic design",
+  "title_accent": "& concept art",
+  "intro": "Par projet : identités de marque déclinées du web au print, logos et illustrations.",
+  "projects": [
+    {
+      "name": "Rouge à Rosé",
+      "featured": true,
+      "description": "Identité complète d'une marque de vins et de jeux de conversation, déclinée du web au print.",
+      "tags": "Identité · Web · App · Print · Packaging",
+      "items": [
+        { "title": "Charte graphique", "category": "Identité", "image": "", "wide": true },
+        { "title": "Logo", "category": "Identité", "image": "", "wide": false },
+        { "title": "Site web", "category": "Web", "image": "", "wide": false },
+        { "title": "Application", "category": "App", "image": "", "wide": false },
+        { "title": "Visuels application", "category": "App", "image": "", "wide": false },
+        { "title": "Couverture flyer", "category": "Print", "image": "", "wide": false },
+        { "title": "Les Cartes Arrosées", "category": "Jeu & packaging", "image": "", "wide": false }
+      ]
+    },
+    {
+      "name": "Game Campus",
+      "featured": false,
+      "description": "Communication d'un tiers-lieu de création numérique.",
+      "tags": "Web · Print · Motion",
+      "items": [
+        { "title": "Bannière animée", "category": "Web", "image": "", "wide": true },
+        { "title": "Flyer", "category": "Print", "image": "", "wide": false },
+        { "title": "Écrans de jeu", "category": "UI", "image": "", "wide": false }
+      ]
+    },
+    {
+      "name": "Logos",
+      "featured": false,
+      "description": "Créations de logos.",
+      "tags": "Identité",
+      "items": [
+        { "title": "Création de logo", "category": "Logo", "image": "", "wide": false },
+        { "title": "Création de logo", "category": "Logo", "image": "", "wide": false },
+        { "title": "Nomunicards", "category": "Identité", "image": "", "wide": false }
+      ]
+    },
+    {
+      "name": "Illustration & concept art",
+      "featured": false,
+      "description": "Personnages, univers et recherches graphiques.",
+      "tags": "Character design · Game art",
+      "items": [
+        { "title": "Enkima", "category": "Concept art", "image": "", "wide": false },
+        { "title": "Character design", "category": "Illustration", "image": "", "wide": false },
+        { "title": "Aum", "category": "Game art", "image": "", "wide": false },
+        { "title": "La Derpina", "category": "Illustration", "image": "", "wide": false }
+      ]
+    }
+  ]
+}
