@@ -1,0 +1,20 @@
+{
+  "kicker": "Direction & méthode",
+  "title": "Je ne livre pas que des vidéos.",
+  "title_accent": "Je fais tourner une équipe.",
+  "stats": [
+    { "value": "6", "label": "créatifs encadrés, dont 5 recrutés et 3 formés" },
+    { "value": "23", "label": "pays cibles" },
+    { "value": "3", "label": "zones globales pilotées : APAC, EMEA, LATAM" },
+    { "value": "80+", "label": "vidéos livrées par an" }
+  ],
+  "method_title": "Comment je travaille",
+  "steps": [
+    { "name": "Brief", "text": "Cadrer le message et le public" },
+    { "name": "Storyboard", "text": "Valider le récit avant de produire" },
+    { "name": "Production", "text": "Animation, montage, captation" },
+    { "name": "Déclinaisons", "text": "Formats, langues, marchés" }
+  ],
+  "contact_title": "Un poste de lead ?",
+  "contact_accent": "Échangeons."
+}
