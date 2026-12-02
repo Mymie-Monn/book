@@ -1,0 +1,39 @@
+{
+  "sections": [
+    {
+      "anchor": "product",
+      "kicker": "Startups, SaaS & annonceurs",
+      "title": "Product",
+      "title_accent": "& case studies",
+      "pitch": "Vidéos promo pour apps et plateformes SaaS, et case studies qui racontent une campagne et ses résultats.",
+      "videos": [
+        { "title": "TAM · Promotional video", "role": "Outil publicitaire SaaS · Script, storyboard, animation", "duration": "", "url": "https://vimeo.com/1192718956", "thumbnail": "" },
+        { "title": "The platform that means business", "role": "Plateforme adtech · Du script à l'animation", "duration": "", "url": "https://vimeo.com/1058939365", "thumbnail": "" },
+        { "title": "Corporate video", "role": "Plateforme adtech · Script, storyboard, animation", "duration": "", "url": "https://vimeo.com/1192655810", "thumbnail": "" },
+        { "title": "Apple · Case study reel", "role": "Storyboard, animation", "duration": "", "url": "https://vimeo.com/1192654414", "thumbnail": "" }
+      ]
+    },
+    {
+      "anchor": "habillage",
+      "kicker": "Témoignages & interviews",
+      "title": "Habillage",
+      "title_accent": "vidéo",
+      "pitch": "Montage et habillage graphique de témoignages, d'interviews et de formats éditoriaux : titrages, synthés, rythme.",
+      "videos": [
+        { "title": "Team Innovation · RH", "role": "Équipe internationale · Script, montage, habillage", "duration": "", "url": "https://vimeo.com/1058938407", "thumbnail": "" },
+        { "title": "Previously in · Pilote", "role": "Association contre le racisme · Concept, script, storyboard, montage, habillage, animation", "duration": "", "url": "https://vimeo.com/1192660646", "thumbnail": "" }
+      ]
+    },
+    {
+      "anchor": "story",
+      "kicker": "Agences & associations",
+      "title": "Storytelling",
+      "title_accent": "engagé",
+      "pitch": "Récits engagés et animation narrative.",
+      "videos": [
+        { "title": "Le Manifeste des 308", "role": "Association contre les féminicides en Guadeloupe · Direction artistique, storyboard, animation", "duration": "02:27", "url": "https://www.youtube.com/watch?v=4wg0HfrY4-0", "thumbnail": "" },
+        { "title": "A simple story · Hyundai", "role": "Publicité · Script, storyboard, animation · Personnages de Zhi Huang Dong", "duration": "", "url": "https://vimeo.com/68525313", "thumbnail": "" }
+      ]
+    }
+  ]
+}
