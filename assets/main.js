@@ -194,10 +194,10 @@
     const g = gallery;
     $('#galerie').innerHTML = fx([['rose', 'b2', 'width:760px;height:760px;right:-200px;top:-320px'], ['lilac', 'b3', 'width:560px;height:560px;left:-160px;bottom:-320px']]) +
       `<div class="wrap"><div><p class="sec-kicker">${amp(tr(g, 'kicker'))}</p><h2 class="h2">${amp(tr(g, 'title'))}<br>${accent(tr(g, 'title_accent'))}</h2></div><p class="sec-pitch">${amp(tr(g, 'intro'))}</p></div>`;
-    $('#galerie-items').innerHTML = `<div class="wrap">${(g.projects || []).map((p) => `
+    $('#galerie-items').innerHTML = `<div class="wrap">${(g.projects || []).map((p) => ({ ...p, items: (p.items || []).filter((it) => it.image) })).filter((p) => p.items.length).map((p) => `
       <article class="project${p.featured ? ' featured' : ''}">
         <div class="project-head"><div><h3>${amp(tr(p, 'name'))}</h3><p class="project-desc">${amp(tr(p, 'description'))}</p></div><p class="project-tags">${amp(tr(p, 'tags'))}</p></div>
-        <div class="ggrid">${(p.items || []).map((it) => `
+        <div class="ggrid">${p.items.map((it) => `
           <figure class="gitem${it.wide ? ' wide' : ''}"><div class="gimg">${it.image ? `<img src="${esc(it.image)}" alt="${esc(tr(it, 'title'))}" loading="lazy">` : ''}</div>
           <figcaption><span>${amp(tr(it, 'title'))}</span><span>${amp(tr(it, 'category'))}</span></figcaption></figure>`).join('')}</div>
       </article>`).join('')}</div>`;
