@@ -3,133 +3,403 @@ backend:
   repo: Mymie-Monn/book
   branch: main
   commit_messages:
-    update: "Mise à jour : {{slug}}"
-    uploadMedia: "Ajout média : {{path}}"
-    deleteMedia: "Suppression média : {{path}}"
-
+    update: 'Mise à jour : {{slug}}'
+    uploadMedia: 'Ajout média : {{path}}'
+    deleteMedia: 'Suppression média : {{path}}'
 locale: fr
 site_url: /
 display_url: /
 media_folder: images/uploads
 public_folder: /images/uploads
-
 collections:
-  - name: pages
-    label: Contenus du site
-    editor:
-      preview: false
-    files:
-      - name: site
-        label: Accueil, showreel et contact
-        file: content/site.json
-        fields:
-          - { name: name, label: Nom, widget: string }
-          - { name: meta_title, label: Titre de l'onglet (Google), widget: string }
-          - { name: meta_description, label: Description (Google), widget: text }
-          - { name: availability, label: "Badge de disponibilité (vide = masqué)", widget: string, required: false }
-          - name: hero
-            label: En-tête
-            widget: object
-            fields:
-              - { name: kicker, label: Surtitre, widget: string }
-              - { name: title, label: "Titre, ligne 1", widget: string }
-              - { name: title_accent, label: "Titre, ligne 2 (italique dégradé)", widget: string }
-              - { name: text, label: Paragraphe, widget: text }
-              - { name: cta_mission, label: Bouton mission, widget: string }
-              - { name: cta_lead, label: Bouton lead, widget: string }
-          - name: showreel
-            label: Showreel
-            widget: object
-            fields:
-              - { name: vimeo_url, label: "Lien Vimeo du showreel (prioritaire s'il est rempli)", widget: string, required: false }
-              - { name: file, label: "Fichier vidéo (si pas de lien Vimeo, 50 Mo max)", widget: file, required: false }
-              - { name: poster, label: Image d'attente, widget: image, required: false }
-          - { name: audiences, label: Ligne sous le showreel, widget: string }
-          - name: contact
-            label: Contact
-            widget: object
-            fields:
-              - { name: title, label: "Titre, ligne 1", widget: string }
-              - { name: title_accent, label: "Titre, ligne 2 (italique dégradé)", widget: string }
-              - { name: email, label: Email, widget: string }
-              - { name: phone, label: Téléphone, widget: string, required: false }
-              - { name: malt, label: Lien Malt, widget: string, required: false }
-              - { name: linkedin, label: Lien LinkedIn, widget: string, required: false }
-              - { name: vimeo, label: Lien Vimeo, widget: string, required: false }
-
+- name: pages
+  label: Contenus du site (FR + EN)
+  editor:
+    preview: false
+  files:
+  - name: site
+    label: Accueil, showreel et contact
+    file: content/site.json
+    fields:
+    - name: name
+      label: Nom
+      widget: string
+    - name: meta_title
+      label: Titre de l'onglet (Google) (FR)
+      widget: string
+    - name: meta_title_en
+      label: Titre de l'onglet (Google) (EN)
+      widget: string
+      required: false
+    - name: meta_description
+      label: Description (Google) (FR)
+      widget: text
+    - name: meta_description_en
+      label: Description (Google) (EN)
+      widget: text
+      required: false
+    - name: availability
+      label: Badge de disponibilité (vide = masqué) (FR)
+      widget: string
+      required: false
+    - name: availability_en
+      label: Badge de disponibilité (vide = masqué) (EN)
+      widget: string
+      required: false
+    - name: hero
+      label: En-tête
+      widget: object
+      fields:
+      - name: kicker
+        label: Surtitre (FR)
+        widget: string
+      - name: kicker_en
+        label: Surtitre (EN)
+        widget: string
+        required: false
+      - name: title
+        label: Titre, ligne 1 (FR)
+        widget: string
+      - name: title_en
+        label: Titre, ligne 1 (EN)
+        widget: string
+        required: false
+      - name: title_accent
+        label: Titre, ligne 2 (italique dégradé) (FR)
+        widget: string
+      - name: title_accent_en
+        label: Titre, ligne 2 (italique dégradé) (EN)
+        widget: string
+        required: false
+      - name: text
+        label: Paragraphe (FR)
+        widget: text
+      - name: text_en
+        label: Paragraphe (EN)
+        widget: text
+        required: false
+      - name: cta_mission
+        label: Bouton mission (FR)
+        widget: string
+      - name: cta_mission_en
+        label: Bouton mission (EN)
+        widget: string
+        required: false
+      - name: cta_lead
+        label: Bouton lead (FR)
+        widget: string
+      - name: cta_lead_en
+        label: Bouton lead (EN)
+        widget: string
+        required: false
+    - name: showreel
+      label: Showreel
+      widget: object
+      fields:
+      - name: vimeo_url
+        label: Lien Vimeo du showreel (prioritaire s'il est rempli)
+        widget: string
+        required: false
+      - name: file
+        label: Fichier vidéo (si pas de lien Vimeo, 50 Mo max)
+        widget: file
+        required: false
+      - name: poster
+        label: Image d'attente
+        widget: image
+        required: false
+    - name: audiences
+      label: Ligne sous le showreel (FR)
+      widget: string
+    - name: audiences_en
+      label: Ligne sous le showreel (EN)
+      widget: string
+      required: false
+    - name: contact
+      label: Contact
+      widget: object
+      fields:
+      - name: title
+        label: Titre, ligne 1 (FR)
+        widget: string
+      - name: title_en
+        label: Titre, ligne 1 (EN)
+        widget: string
+        required: false
+      - name: title_accent
+        label: Titre, ligne 2 (italique dégradé) (FR)
+        widget: string
+      - name: title_accent_en
+        label: Titre, ligne 2 (italique dégradé) (EN)
+        widget: string
+        required: false
+      - name: email
+        label: Email
+        widget: string
+      - name: phone
+        label: Téléphone
+        widget: string
+        required: false
+      - name: malt
+        label: Lien Malt
+        widget: string
+        required: false
+      - name: linkedin
+        label: Lien LinkedIn
+        widget: string
+        required: false
+      - name: vimeo
+        label: Lien Vimeo
+        widget: string
+        required: false
+  - name: videos
+    label: Vidéos (sections)
+    file: content/videos.json
+    fields:
+    - name: sections
+      label: Sections
+      widget: list
+      summary: '{{fields.title}} {{fields.title_accent}}'
+      fields:
+      - name: anchor
+        label: Ancre (identifiant court, sans espace)
+        widget: string
+      - name: nav
+        label: Nom dans le menu (FR)
+        widget: string
+      - name: nav_en
+        label: Nom dans le menu (EN)
+        widget: string
+        required: false
+      - name: kicker
+        label: Surtitre (FR)
+        widget: string
+      - name: kicker_en
+        label: Surtitre (EN)
+        widget: string
+        required: false
+      - name: title
+        label: Titre, ligne 1 (FR)
+        widget: string
+      - name: title_en
+        label: Titre, ligne 1 (EN)
+        widget: string
+        required: false
+      - name: title_accent
+        label: Titre, ligne 2 (italique dégradé) (FR)
+        widget: string
+      - name: title_accent_en
+        label: Titre, ligne 2 (italique dégradé) (EN)
+        widget: string
+        required: false
+      - name: pitch
+        label: Texte (FR)
+        widget: text
+      - name: pitch_en
+        label: Texte (EN)
+        widget: text
+        required: false
       - name: videos
-        label: Vidéos (sections)
-        file: content/videos.json
+        label: Vidéos (plus de 4 = carrousel)
+        widget: list
+        summary: '{{fields.title}}'
         fields:
-          - name: sections
-            label: Sections
-            widget: list
-            summary: "{{fields.title}} {{fields.title_accent}}"
-            fields:
-              - { name: anchor, label: "Ancre (product, habillage, story)", widget: string }
-              - { name: kicker, label: Surtitre, widget: string }
-              - { name: title, label: "Titre, ligne 1", widget: string }
-              - { name: title_accent, label: "Titre, ligne 2 (italique dégradé)", widget: string }
-              - { name: pitch, label: Texte, widget: text }
-              - name: videos
-                label: Vidéos
-                widget: list
-                summary: "{{fields.title}}"
-                fields:
-                  - { name: title, label: Titre, widget: string }
-                  - { name: role, label: "Contexte et rôle", widget: string }
-                  - { name: url, label: "Lien Vimeo ou YouTube", widget: string }
-                  - { name: duration, label: "Durée (vide = automatique pour Vimeo)", widget: string, required: false }
-                  - { name: thumbnail, label: "Vignette (vide = automatique)", widget: image, required: false }
-
-      - name: gallery
-        label: Galerie
-        file: content/gallery.json
+        - name: title
+          label: Titre (FR)
+          widget: string
+        - name: title_en
+          label: Titre (EN)
+          widget: string
+          required: false
+        - name: role
+          label: Contexte et rôle (FR)
+          widget: text
+        - name: role_en
+          label: Contexte et rôle (EN)
+          widget: text
+          required: false
+        - name: url
+          label: Lien Vimeo ou YouTube (vide si fichier)
+          widget: string
+          required: false
+        - name: file
+          label: Ou fichier vidéo hébergé sur le site (50 Mo max)
+          widget: file
+          required: false
+        - name: thumbnail
+          label: Vignette (vide = automatique pour Vimeo/YouTube)
+          widget: image
+          required: false
+        - name: duration
+          label: Durée (vide = automatique)
+          widget: string
+          required: false
+  - name: gallery
+    label: Galerie
+    file: content/gallery.json
+    fields:
+    - name: kicker
+      label: Surtitre (FR)
+      widget: string
+    - name: kicker_en
+      label: Surtitre (EN)
+      widget: string
+      required: false
+    - name: title
+      label: Titre, ligne 1 (FR)
+      widget: string
+    - name: title_en
+      label: Titre, ligne 1 (EN)
+      widget: string
+      required: false
+    - name: title_accent
+      label: Titre, ligne 2 (italique dégradé) (FR)
+      widget: string
+    - name: title_accent_en
+      label: Titre, ligne 2 (italique dégradé) (EN)
+      widget: string
+      required: false
+    - name: intro
+      label: Texte (FR)
+      widget: text
+    - name: intro_en
+      label: Texte (EN)
+      widget: text
+      required: false
+    - name: projects
+      label: Projets
+      widget: list
+      summary: '{{fields.name}}'
+      fields:
+      - name: name
+        label: Nom du projet (FR)
+        widget: string
+      - name: name_en
+        label: Nom du projet (EN)
+        widget: string
+        required: false
+      - name: featured
+        label: Projet vedette (titre plus grand)
+        widget: boolean
+        default: false
+      - name: description
+        label: Description (FR)
+        widget: text
+      - name: description_en
+        label: Description (EN)
+        widget: text
+        required: false
+      - name: tags
+        label: Supports (ex. Web · Print) (FR)
+        widget: string
+      - name: tags_en
+        label: Supports (ex. Web · Print) (EN)
+        widget: string
+        required: false
+      - name: items
+        label: Visuels
+        widget: list
+        summary: '{{fields.title}} · {{fields.category}}'
         fields:
-          - { name: kicker, label: Surtitre, widget: string }
-          - { name: title, label: "Titre, ligne 1", widget: string }
-          - { name: title_accent, label: "Titre, ligne 2 (italique dégradé)", widget: string }
-          - { name: intro, label: Texte, widget: text }
-          - name: projects
-            label: Projets
-            widget: list
-            summary: "{{fields.name}}"
-            fields:
-              - { name: name, label: Nom du projet, widget: string }
-              - { name: featured, label: "Projet vedette (titre plus grand)", widget: boolean, default: false }
-              - { name: description, label: Description, widget: text }
-              - { name: tags, label: "Supports (ex. Web · Print)", widget: string }
-              - name: items
-                label: Visuels
-                widget: list
-                summary: "{{fields.title}} · {{fields.category}}"
-                fields:
-                  - { name: image, label: Image, widget: image, required: false }
-                  - { name: title, label: Titre, widget: string }
-                  - { name: category, label: Catégorie, widget: string }
-                  - { name: wide, label: "Grand format (2 × 2)", widget: boolean, default: false }
-
-      - name: lead
-        label: Page « Recruter une lead »
-        file: content/lead.json
-        fields:
-          - { name: kicker, label: Surtitre, widget: string }
-          - { name: title, label: "Titre, ligne 1", widget: string }
-          - { name: title_accent, label: "Titre, ligne 2 (italique dégradé)", widget: string }
-          - name: stats
-            label: Chiffres
-            widget: list
-            summary: "{{fields.value}} {{fields.label}}"
-            fields:
-              - { name: value, label: Chiffre, widget: string }
-              - { name: label, label: Légende, widget: string }
-          - { name: method_title, label: Titre méthode, widget: string }
-          - name: steps
-            label: Étapes
-            widget: list
-            summary: "{{fields.name}}"
-            fields:
-              - { name: name, label: Étape, widget: string }
-              - { name: text, label: Description, widget: string }
-          - { name: contact_title, label: "Titre contact, ligne 1", widget: string }
-          - { name: contact_accent, label: "Titre contact, ligne 2 (italique dégradé)", widget: string }
+        - name: image
+          label: Image
+          widget: image
+          required: false
+        - name: title
+          label: Titre (FR)
+          widget: string
+        - name: title_en
+          label: Titre (EN)
+          widget: string
+          required: false
+        - name: category
+          label: Catégorie (FR)
+          widget: string
+        - name: category_en
+          label: Catégorie (EN)
+          widget: string
+          required: false
+        - name: wide
+          label: Grand format (2 × 2)
+          widget: boolean
+          default: false
+  - name: lead
+    label: Page « Recruter une lead »
+    file: content/lead.json
+    fields:
+    - name: kicker
+      label: Surtitre (FR)
+      widget: string
+    - name: kicker_en
+      label: Surtitre (EN)
+      widget: string
+      required: false
+    - name: title
+      label: Titre, ligne 1 (FR)
+      widget: string
+    - name: title_en
+      label: Titre, ligne 1 (EN)
+      widget: string
+      required: false
+    - name: title_accent
+      label: Titre, ligne 2 (italique dégradé) (FR)
+      widget: string
+    - name: title_accent_en
+      label: Titre, ligne 2 (italique dégradé) (EN)
+      widget: string
+      required: false
+    - name: stats
+      label: Chiffres
+      widget: list
+      summary: '{{fields.value}} {{fields.label}}'
+      fields:
+      - name: value
+        label: Chiffre
+        widget: string
+      - name: label
+        label: Légende (FR)
+        widget: string
+      - name: label_en
+        label: Légende (EN)
+        widget: string
+        required: false
+    - name: method_title
+      label: Titre méthode (FR)
+      widget: string
+    - name: method_title_en
+      label: Titre méthode (EN)
+      widget: string
+      required: false
+    - name: steps
+      label: Étapes
+      widget: list
+      summary: '{{fields.name}}'
+      fields:
+      - name: name
+        label: Étape (FR)
+        widget: string
+      - name: name_en
+        label: Étape (EN)
+        widget: string
+        required: false
+      - name: text
+        label: Description (FR)
+        widget: string
+      - name: text_en
+        label: Description (EN)
+        widget: string
+        required: false
+    - name: contact_title
+      label: Titre contact, ligne 1 (FR)
+      widget: string
+    - name: contact_title_en
+      label: Titre contact, ligne 1 (EN)
+      widget: string
+      required: false
+    - name: contact_accent
+      label: Titre contact, ligne 2 (italique dégradé) (FR)
+      widget: string
+    - name: contact_accent_en
+      label: Titre contact, ligne 2 (italique dégradé) (EN)
+      widget: string
+      required: false
