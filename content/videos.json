@@ -1,17 +1,17 @@
 {
   "sections": [
     {
-      "anchor": "product",
+      "pitch": "Vidéos promo pour apps et plateformes SaaS, et case studies qui racontent une campagne et ses résultats.",
       "nav": "Product",
       "nav_en": "Product",
-      "kicker": "Startups, SaaS & annonceurs",
-      "kicker_en": "Startups, SaaS & advertisers",
-      "title": "Product",
+      "pitch_en": "Promo videos for apps and SaaS platforms, and case studies that tell the story of a campaign and its results.",
       "title_en": "Product",
       "title_accent": "& case studies",
+      "kicker": "Startups, SaaS & annonceurs",
+      "anchor": "product",
+      "kicker_en": "Startups, SaaS & advertisers",
       "title_accent_en": "& case studies",
-      "pitch": "Vidéos promo pour apps et plateformes SaaS, et case studies qui racontent une campagne et ses résultats.",
-      "pitch_en": "Promo videos for apps and SaaS platforms, and case studies that tell the story of a campaign and its results.",
+      "title": "Product",
       "videos": [
         {
           "title": "Apple · Case study reel",
@@ -66,17 +66,17 @@
       ]
     },
     {
-      "anchor": "story",
+      "pitch": "Récits engagés et animation narrative.",
       "nav": "Storytelling",
       "nav_en": "Storytelling",
-      "kicker": "Agences & associations",
-      "kicker_en": "Agencies & non-profits",
-      "title": "Storytelling",
+      "pitch_en": "Committed stories and narrative animation.",
       "title_en": "Storytelling",
       "title_accent": "engagé",
+      "kicker": "Agences & associations",
+      "anchor": "story",
+      "kicker_en": "Agencies & non-profits",
       "title_accent_en": "with purpose",
-      "pitch": "Récits engagés et animation narrative.",
-      "pitch_en": "Committed stories and narrative animation.",
+      "title": "Storytelling",
       "videos": [
         {
           "title": "A simple story · Hyundai",
@@ -111,17 +111,17 @@
       ]
     },
     {
-      "anchor": "ia",
+      "pitch": "L'IA générative intégrée à un vrai pipeline de post-production : direction, montage, étalonnage et finitions.",
       "nav": "Trucages & IA",
       "nav_en": "VFX & AI",
-      "kicker": "Post-production & IA générative",
-      "kicker_en": "Post-production & generative AI",
-      "title": "Trucages",
+      "pitch_en": "Generative AI built into a real post-production pipeline: direction, editing, grading and finishing.",
       "title_en": "VFX",
       "title_accent": "& IA",
+      "kicker": "Post-production & IA générative",
+      "anchor": "ia",
+      "kicker_en": "Post-production & generative AI",
       "title_accent_en": "& AI",
-      "pitch": "L'IA générative intégrée à un vrai pipeline de post-production : direction, montage, étalonnage et finitions.",
-      "pitch_en": "Generative AI built into a real post-production pipeline: direction, editing, grading and finishing.",
+      "title": "Trucages",
       "videos": [
         {
           "title": "Portfolio LTT · Trucages IA",
@@ -131,7 +131,7 @@
           "url": "",
           "file": "/images/uploads/ltt-trucages-ia.mp4",
           "duration": "",
-          "thumbnail": "/images/uploads/ltt-trucages-ia.jpg"
+          "thumbnail": "/images/uploads/capture-d’écran-2026-12-03-à-01.23.02.png"
         },
         {
           "title": "NOMA · Making-of IA",
