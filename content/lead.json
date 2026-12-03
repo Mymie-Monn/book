@@ -3,18 +3,60 @@
   "title": "Je ne livre pas que des vidéos.",
   "title_accent": "Je fais tourner une équipe.",
   "stats": [
-    { "value": "6", "label": "créatifs encadrés, dont 5 recrutés et 3 formés" },
-    { "value": "23", "label": "pays cibles" },
-    { "value": "3", "label": "zones globales pilotées : APAC, EMEA, LATAM" },
-    { "value": "80+", "label": "vidéos livrées par an" }
+    {
+      "value": "6",
+      "label": "créatifs encadrés, dont 5 recrutés et 3 formés",
+      "label_en": "creatives managed, 5 of them recruited and 3 trained"
+    },
+    {
+      "value": "23",
+      "label": "pays cibles",
+      "label_en": "target countries"
+    },
+    {
+      "value": "3",
+      "label": "zones globales pilotées : APAC, EMEA, LATAM",
+      "label_en": "global regions managed: APAC, EMEA, LATAM"
+    },
+    {
+      "value": "80+",
+      "label": "vidéos livrées par an",
+      "label_en": "videos delivered per year"
+    }
   ],
   "method_title": "Comment je travaille",
   "steps": [
-    { "name": "Brief", "text": "Cadrer le message et le public" },
-    { "name": "Storyboard", "text": "Valider le récit avant de produire" },
-    { "name": "Production", "text": "Animation, montage, captation" },
-    { "name": "Déclinaisons", "text": "Formats, langues, marchés" }
+    {
+      "name": "Brief",
+      "text": "Cadrer le message et le public",
+      "name_en": "Brief",
+      "text_en": "Define the message and the audience"
+    },
+    {
+      "name": "Storyboard",
+      "text": "Valider le récit avant de produire",
+      "name_en": "Storyboard",
+      "text_en": "Lock the story before production"
+    },
+    {
+      "name": "Production",
+      "text": "Animation, montage, captation",
+      "name_en": "Production",
+      "text_en": "Animation, editing, shooting"
+    },
+    {
+      "name": "Déclinaisons",
+      "text": "Formats, langues, marchés",
+      "name_en": "Roll-out",
+      "text_en": "Formats, languages, markets"
+    }
   ],
   "contact_title": "Un poste de lead ?",
-  "contact_accent": "Échangeons."
+  "contact_accent": "Échangeons.",
+  "kicker_en": "Direction & method",
+  "title_en": "I don't just deliver videos.",
+  "title_accent_en": "I run a team.",
+  "method_title_en": "How I work",
+  "contact_title_en": "Hiring a lead?",
+  "contact_accent_en": "Let's talk."
 }
