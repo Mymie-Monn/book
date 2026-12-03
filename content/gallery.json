@@ -7,8 +7,8 @@
     {
       "name": "Rouge à Rosé",
       "featured": true,
-      "description": "Identité complète d'une marque de vins et de jeux de conversation, déclinée du web au print.",
-      "tags": "Identité · Web · App · Print · Packaging",
+      "description": "Je suis à l'origine du brand design de Rouge à Rosé : identité de marque, webdesign du site et design de l'application Les Cartes Arrosées. J'ai aussi mené le prototypage de coffrets sur mesure pour le print et conçu une collection de jeux de cartes imprimés en France.",
+      "tags": "Brand design · Web · App · Print · Packaging",
       "items": [
         {
           "title": "Site web",
@@ -27,12 +27,44 @@
           "category_en": "App"
         },
         {
+          "title": "L'application en jeu",
+          "category": "App",
+          "image": "/images/uploads/rar-app-mobile.jpg",
+          "wide": false,
+          "title_en": "The app in play",
+          "category_en": "App"
+        },
+        {
           "title": "Logo Les Cartes Arrosées",
           "category": "Identité",
           "image": "/images/uploads/rar-cartes-arrosees.jpg",
           "wide": false,
           "title_en": "Les Cartes Arrosées logo",
           "category_en": "Identity"
+        },
+        {
+          "title": "Jeu de cartes imprimé en France",
+          "category": "Print",
+          "image": "/images/uploads/rar-cartes-jeu.jpg",
+          "wide": false,
+          "title_en": "Card game printed in France",
+          "category_en": "Print"
+        },
+        {
+          "title": "Apéro en amoureux",
+          "category": "Print",
+          "image": "/images/uploads/rar-apero-amoureux.jpg",
+          "wide": false,
+          "title_en": "Apéro en amoureux",
+          "category_en": "Print"
+        },
+        {
+          "title": "Design du coffret",
+          "category": "Packaging",
+          "image": "/images/uploads/rar-coffret-design.jpg",
+          "wide": false,
+          "title_en": "Gift box design",
+          "category_en": "Packaging"
         },
         {
           "title": "Coffret cadeau",
@@ -52,8 +84,8 @@
         }
       ],
       "name_en": "Rouge à Rosé",
-      "description_en": "Complete identity for a wine and conversation-game brand, rolled out from web to print.",
-      "tags_en": "Identity · Web · App · Print · Packaging"
+      "description_en": "I created Rouge à Rosé's brand design: brand identity, website design and the UI of the Les Cartes Arrosées app. I also led the prototyping of custom gift boxes for print and designed a collection of card games printed in France.",
+      "tags_en": "Brand design · Web · App · Print · Packaging"
     },
     {
       "name": "Game Campus",
