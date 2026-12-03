@@ -1,30 +1,4 @@
 {
-  "kicker": "Direction & méthode",
-  "title": "Je ne livre pas que des vidéos.",
-  "title_accent": "Je fais tourner une équipe.",
-  "stats": [
-    {
-      "value": "6",
-      "label": "créatifs encadrés, dont 5 recrutés et 3 formés",
-      "label_en": "creatives managed, 5 of them recruited and 3 trained"
-    },
-    {
-      "value": "23",
-      "label": "pays cibles",
-      "label_en": "target countries"
-    },
-    {
-      "value": "3",
-      "label": "zones globales pilotées : APAC, EMEA, LATAM",
-      "label_en": "global regions managed: APAC, EMEA, LATAM"
-    },
-    {
-      "value": "80+",
-      "label": "vidéos livrées par an",
-      "label_en": "videos delivered per year"
-    }
-  ],
-  "method_title": "Comment je travaille",
   "steps": [
     {
       "name": "Brief",
@@ -51,12 +25,38 @@
       "text_en": "Formats, languages, markets"
     }
   ],
-  "contact_title": "Un poste de lead ?",
   "contact_accent": "Échangeons.",
-  "kicker_en": "Direction & method",
-  "title_en": "I don't just deliver videos.",
-  "title_accent_en": "I run a team.",
   "method_title_en": "How I work",
   "contact_title_en": "Hiring a lead?",
+  "title_en": "I don't just deliver videos.",
+  "title_accent": "Je fais tourner une équipe.",
+  "kicker": "Direction & méthode",
+  "kicker_en": "Direction & method",
+  "title_accent_en": "I run a team.",
+  "title": "Je ne livre pas que des vidéos.",
+  "contact_title": "Un poste de lead ?",
+  "method_title": "Comment je travaille",
+  "stats": [
+    {
+      "value": "9",
+      "label": "créatifs encadrés, dont 5 recrutés et 3 formés",
+      "label_en": "creatives managed, 5 of them recruited and 3 trained"
+    },
+    {
+      "value": "23",
+      "label": "pays cibles",
+      "label_en": "target countries"
+    },
+    {
+      "value": "3",
+      "label": "zones globales pilotées : APAC, EMEA, LATAM",
+      "label_en": "global regions managed: APAC, EMEA, LATAM"
+    },
+    {
+      "value": "80+",
+      "label": "vidéos livrées par an",
+      "label_en": "videos delivered per year"
+    }
+  ],
   "contact_accent_en": "Let's talk."
 }
