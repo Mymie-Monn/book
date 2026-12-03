@@ -2,37 +2,147 @@
   "sections": [
     {
       "anchor": "product",
+      "nav": "Product",
+      "nav_en": "Product",
       "kicker": "Startups, SaaS & annonceurs",
+      "kicker_en": "Startups, SaaS & advertisers",
       "title": "Product",
+      "title_en": "Product",
       "title_accent": "& case studies",
+      "title_accent_en": "& case studies",
       "pitch": "Vidéos promo pour apps et plateformes SaaS, et case studies qui racontent une campagne et ses résultats.",
+      "pitch_en": "Promo videos for apps and SaaS platforms, and case studies that tell the story of a campaign and its results.",
       "videos": [
-        { "title": "TAM · Promotional video", "role": "Outil publicitaire SaaS · Script, storyboard, animation", "duration": "", "url": "https://vimeo.com/1192718956", "thumbnail": "" },
-        { "title": "The platform that means business", "role": "Plateforme adtech · Du script à l'animation", "duration": "", "url": "https://vimeo.com/1058939365", "thumbnail": "" },
-        { "title": "Corporate video", "role": "Plateforme adtech · Script, storyboard, animation", "duration": "", "url": "https://vimeo.com/1192655810", "thumbnail": "" },
-        { "title": "Apple · Case study reel", "role": "Storyboard, animation", "duration": "", "url": "https://vimeo.com/1192654414", "thumbnail": "" }
-      ]
-    },
-    {
-      "anchor": "habillage",
-      "kicker": "Témoignages & interviews",
-      "title": "Habillage",
-      "title_accent": "vidéo",
-      "pitch": "Montage et habillage graphique de témoignages, d'interviews et de formats éditoriaux : titrages, synthés, rythme.",
-      "videos": [
-        { "title": "Team Innovation · RH", "role": "Équipe internationale · Script, montage, habillage", "duration": "", "url": "https://vimeo.com/1058938407", "thumbnail": "" },
-        { "title": "Previously in · Pilote", "role": "Association contre le racisme · Concept, script, storyboard, montage, habillage, animation", "duration": "", "url": "https://vimeo.com/1192660646", "thumbnail": "" }
+        {
+          "title": "Apple · Case study reel",
+          "title_en": "Apple · Case study reel",
+          "role": "Storyboard, animation",
+          "role_en": "Storyboard, animation",
+          "url": "https://vimeo.com/1192654414",
+          "file": "",
+          "duration": "",
+          "thumbnail": ""
+        },
+        {
+          "title": "The platform that means business",
+          "title_en": "The platform that means business",
+          "role": "Plateforme adtech · Du script à l'animation",
+          "role_en": "Adtech platform · From script to animation",
+          "url": "https://vimeo.com/1058939365",
+          "file": "",
+          "duration": "",
+          "thumbnail": ""
+        },
+        {
+          "title": "TAM · Promotional video",
+          "title_en": "TAM · Promotional video",
+          "role": "Outil publicitaire SaaS · Script, storyboard, animation",
+          "role_en": "SaaS advertising tool · Script, storyboard, animation",
+          "url": "https://vimeo.com/1192718956",
+          "file": "",
+          "duration": "",
+          "thumbnail": ""
+        },
+        {
+          "title": "Corporate video",
+          "title_en": "Corporate video",
+          "role": "Plateforme adtech · Script, storyboard, animation",
+          "role_en": "Adtech platform · Script, storyboard, animation",
+          "url": "https://vimeo.com/1192655810",
+          "file": "",
+          "duration": "",
+          "thumbnail": ""
+        },
+        {
+          "title": "Team Innovation · RH",
+          "title_en": "Team Innovation · HR",
+          "role": "Équipe internationale · Script, montage, habillage",
+          "role_en": "International team · Script, editing, motion graphics",
+          "url": "https://vimeo.com/1058938407",
+          "file": "",
+          "duration": "",
+          "thumbnail": ""
+        }
       ]
     },
     {
       "anchor": "story",
+      "nav": "Storytelling",
+      "nav_en": "Storytelling",
       "kicker": "Agences & associations",
+      "kicker_en": "Agencies & non-profits",
       "title": "Storytelling",
+      "title_en": "Storytelling",
       "title_accent": "engagé",
+      "title_accent_en": "with purpose",
       "pitch": "Récits engagés et animation narrative.",
+      "pitch_en": "Committed stories and narrative animation.",
       "videos": [
-        { "title": "Le Manifeste des 308", "role": "Association contre les féminicides en Guadeloupe · Direction artistique, storyboard, animation", "duration": "02:27", "url": "https://www.youtube.com/watch?v=4wg0HfrY4-0", "thumbnail": "" },
-        { "title": "A simple story · Hyundai", "role": "Publicité · Script, storyboard, animation · Personnages de Zhi Huang Dong", "duration": "", "url": "https://vimeo.com/68525313", "thumbnail": "" }
+        {
+          "title": "A simple story · Hyundai",
+          "title_en": "A simple story · Hyundai",
+          "role": "Publicité · Script, storyboard, animation · Personnages de Zhi Huang Dong",
+          "role_en": "Advertising · Script, storyboard, animation · Characters by Zhi Huang Dong",
+          "url": "https://vimeo.com/68525313",
+          "file": "",
+          "duration": "",
+          "thumbnail": ""
+        },
+        {
+          "title": "Previously in · Pilote",
+          "title_en": "Previously in · Pilot",
+          "role": "Association contre le racisme · Concept, script, storyboard, montage, habillage, animation",
+          "role_en": "Anti-racism non-profit · Concept, script, storyboard, editing, motion graphics, animation",
+          "url": "https://vimeo.com/1192660646",
+          "file": "",
+          "duration": "",
+          "thumbnail": ""
+        },
+        {
+          "title": "Le Manifeste des 308",
+          "title_en": "Le Manifeste des 308",
+          "role": "Association contre les féminicides en Guadeloupe · Direction artistique, storyboard, animation",
+          "role_en": "Non-profit against femicide in Guadeloupe · Art direction, storyboard, animation",
+          "url": "https://www.youtube.com/watch?v=4wg0HfrY4-0",
+          "file": "",
+          "duration": "02:27",
+          "thumbnail": ""
+        }
+      ]
+    },
+    {
+      "anchor": "ia",
+      "nav": "Trucages & IA",
+      "nav_en": "VFX & AI",
+      "kicker": "Post-production & IA générative",
+      "kicker_en": "Post-production & generative AI",
+      "title": "Trucages",
+      "title_en": "VFX",
+      "title_accent": "& IA",
+      "title_accent_en": "& AI",
+      "pitch": "L'IA générative intégrée à un vrai pipeline de post-production : direction, montage, étalonnage et finitions.",
+      "pitch_en": "Generative AI built into a real post-production pipeline: direction, editing, grading and finishing.",
+      "videos": [
+        {
+          "title": "Portfolio LTT · Trucages IA",
+          "title_en": "LTT portfolio · AI VFX",
+          "role": "Montage et trucage hybride avec les IA génératives : remplacement de décor sur un plan de série TV, character swap, insertion de nouvelles scènes et extensions de décor, générés avec Seedance, Kling, Nano Banana et Genjutsu, puis étalonnés et finalisés dans After Effects.",
+          "role_en": "Hybrid editing and VFX with generative AI: background replacement on a TV series shot, character swap, new inserted scenes and set extensions, generated with Seedance, Kling, Nano Banana and Genjutsu, then graded and finished in After Effects.",
+          "url": "",
+          "file": "/images/uploads/ltt-trucages-ia.mp4",
+          "duration": "",
+          "thumbnail": "/images/uploads/ltt-trucages-ia.jpg"
+        },
+        {
+          "title": "NOMA · Making-of IA",
+          "title_en": "NOMA · AI making-of",
+          "role": "Making-of d'une campagne produit boostée à l'IA pour NOMA, marque fictive : packshot, pub et UGC générés avec Dreamina (Seedream, Seedance), puis directés et finalisés en post-production.",
+          "role_en": "Making-of of an AI-boosted product campaign for NOMA, a fictional brand: packshot, ad and UGC generated with Dreamina (Seedream, Seedance), then directed and finished in post-production.",
+          "url": "",
+          "file": "/images/uploads/noma-making-of.mp4",
+          "duration": "",
+          "thumbnail": "/images/uploads/noma-making-of.jpg"
+        }
       ]
     }
   ]
