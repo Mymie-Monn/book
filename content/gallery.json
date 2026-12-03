@@ -11,60 +11,44 @@
       "tags": "Identité · Web · App · Print · Packaging",
       "items": [
         {
-          "title": "Charte graphique",
-          "category": "Identité",
-          "image": "",
-          "wide": true,
-          "title_en": "Brand guidelines",
-          "category_en": "Identity"
-        },
-        {
-          "title": "Logo",
-          "category": "Identité",
-          "image": "",
-          "wide": false,
-          "title_en": "Logo",
-          "category_en": "Identity"
-        },
-        {
           "title": "Site web",
           "category": "Web",
-          "image": "",
-          "wide": false,
+          "image": "/images/uploads/rar-site-web.jpg",
+          "wide": true,
           "title_en": "Website",
           "category_en": "Web"
         },
         {
-          "title": "Application",
+          "title": "Application Les Cartes Arrosées",
           "category": "App",
-          "image": "",
+          "image": "/images/uploads/rar-app.jpg",
           "wide": false,
-          "title_en": "App",
+          "title_en": "Les Cartes Arrosées app",
           "category_en": "App"
         },
         {
-          "title": "Visuels application",
-          "category": "App",
-          "image": "",
+          "title": "Logo Les Cartes Arrosées",
+          "category": "Identité",
+          "image": "/images/uploads/rar-cartes-arrosees.jpg",
           "wide": false,
-          "title_en": "App visuals",
-          "category_en": "App"
+          "title_en": "Les Cartes Arrosées logo",
+          "category_en": "Identity"
         },
         {
-          "title": "Couverture flyer",
-          "category": "Print",
-          "image": "",
+          "title": "Coffret cadeau",
+          "category": "Packaging",
+          "image": "/images/uploads/rar-coffret.jpg",
           "wide": false,
-          "title_en": "Flyer cover",
-          "category_en": "Print"
+          "title_en": "Gift box",
+          "category_en": "Packaging"
         },
         {
-          "title": "Les Cartes Arrosées",
-          "category": "Jeu & packaging",
-          "image": "",
+          "title": "Sacs cadeaux",
+          "category": "Packaging",
+          "image": "/images/uploads/rar-sacs-cadeaux.jpg",
           "wide": false,
-          "title_en": "Les Cartes Arrosées",
-          "category_en": "Game & packaging"
+          "title_en": "Gift bags",
+          "category_en": "Packaging"
         }
       ],
       "name_en": "Rouge à Rosé",
