@@ -1,15 +1,24 @@
 {
   "name": "Myriam Monneraud",
   "meta_title": "Myriam Monneraud · Direction artistique & motion design",
+  "meta_title_en": "Myriam Monneraud · Art direction & motion design",
   "meta_description": "Directrice artistique, senior graphic & motion designer. Vidéo, web & print pour startups, agences de communication et associations.",
+  "meta_description_en": "Art director, senior graphic & motion designer. Video, web & print for startups, communication agencies and non-profits.",
   "availability": "Disponible pour de nouvelles missions",
+  "availability_en": "Available for new projects",
   "hero": {
     "kicker": "Direction artistique · Graphic & motion design · Montpellier et remote",
+    "kicker_en": "Art direction · Graphic & motion design · Montpellier & remote",
     "title": "Donner du mouvement",
+    "title_en": "Putting your ideas",
     "title_accent": "à vos idées.",
+    "title_accent_en": "in motion.",
     "text": "Directrice artistique, senior graphic & motion designer, j'accompagne depuis plus de 10 ans des startups, des agences de communication et des associations dans leur identité visuelle vidéo, web & print.",
+    "text_en": "Art director and senior graphic & motion designer, I have spent more than 10 years helping startups, communication agencies and non-profits shape their visual identity across video, web & print.",
     "cta_mission": "Confier une mission",
-    "cta_lead": "Recruter une lead"
+    "cta_mission_en": "Start a project",
+    "cta_lead": "Recruter une lead",
+    "cta_lead_en": "Hire a creative lead"
   },
   "showreel": {
     "vimeo_url": "",
@@ -17,9 +26,12 @@
     "poster": "/images/uploads/vignette-showreel.png"
   },
   "audiences": "Script  · Story-board · Graphisme · Animation · Montage · Motion · Logiciel & IA  · Team Lead",
+  "audiences_en": "Script · Storyboard · Graphic design · Animation · Editing · Motion · Software & AI · Team lead",
   "contact": {
     "title": "Un projet ?",
+    "title_en": "Got a project?",
     "title_accent": "Parlons-en.",
+    "title_accent_en": "Let's talk.",
     "email": "myriam.monneraud@gmail.com",
     "phone": "06 34 57 35 46",
     "malt": "https://www.malt.fr/profile/myriammonneraud1",
