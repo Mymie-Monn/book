@@ -1,8 +1,11 @@
 {
-  "kicker": "Galerie",
-  "title": "Graphic design",
-  "title_accent": "& concept art",
   "intro": "Par projet : identités de marque déclinées du web au print, logos et illustrations.",
+  "title_en": "Graphic design",
+  "title_accent": "& Brand design",
+  "kicker": "Galerie",
+  "kicker_en": "Gallery",
+  "title_accent_en": "& Brand Design",
+  "title": "Graphic design",
   "projects": [
     {
       "name": "Rouge à Rosé",
@@ -201,8 +204,5 @@
       "tags_en": "Character design · Game art"
     }
   ],
-  "kicker_en": "Gallery",
-  "title_en": "Graphic design",
-  "title_accent_en": "& concept art",
   "intro_en": "By project: brand identities rolled out from web to print, logos and illustrations."
 }
